@@ -1,0 +1,8 @@
+[project]
+name = "lecture-summarizer"
+version = "0.1.0"
+description = "Fast, token-efficient local lecture transcription"
+requires-python = ">=3.12"
+dependencies = [
+    "mlx-whisper>=0.4.3",
+]

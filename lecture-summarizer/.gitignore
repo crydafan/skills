@@ -1,0 +1,12 @@
+# Python & virtual environment
+__pycache__/
+*.py[oc]
+*.egg-info
+.venv/
+
+# Generated transcription & frame outputs
+transcripts/
+frames/
+*.txt
+*.srt
+*.vtt
